@@ -1,0 +1,6 @@
+{
+  "name": "CBR TV – Custom IPTV Player & Control Panel",
+  "description": "White-label IPTV Player for Android TV, Fire TV, mobile & desktop with a remote web control panel and intelligent playlist & EPG editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

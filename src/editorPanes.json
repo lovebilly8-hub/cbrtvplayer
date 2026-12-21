@@ -1,0 +1,93 @@
+[
+  {
+    "index": 0,
+    "label": "Channels",
+    "title": "Fast, fluid, hard to break",
+    "desc": "Open a category, tick what you need and edit. Search, filters and your position are remembered when you switch editors.",
+    "ticks": [
+      "Drag &amp; drop ordering – single channel or many at once",
+      "Bulk actions – delete, move or copy to another playlist",
+      "Keyboard – up / down through channels",
+      "Remembered name edits – set prefix removal or search &amp; replace once; new channels are cleaned automatically"
+    ],
+    "image": "/images/editor_tab_0.webp"
+  },
+  {
+    "index": 1,
+    "label": "TV guide (EPG)",
+    "title": "EPG made easy",
+    "desc": "XMLTV guides per country, matched to channels automatically – even US local stations by their call letters.",
+    "ticks": [
+      "Several guides per channel – pick the best source for each",
+      "Smart station match – CBS 4 (KXLF) → KXLF",
+      "Full-day programme view – with programme pictures",
+      "Automatic EPG search – works on a category, a selection or the whole playlist"
+    ],
+    "image": "/images/editor_tab_1.webp"
+  },
+  {
+    "index": 2,
+    "label": "Logos",
+    "title": "The logo studio",
+    "desc": "Logos from your EPG guides and online libraries, set in bulk and never re-compressed.",
+    "ticks": [
+      "One logo for a whole category – or only the ticked channels",
+      "Several sources – guides, TV logos, team and football logos",
+      "Preview first – see the logo big before you set it",
+      "Not-found list – jump straight to what still needs a manual search"
+    ],
+    "image": "/images/editor_tab_2.webp"
+  },
+  {
+    "index": 3,
+    "label": "Movies",
+    "title": "Movies &amp; covers",
+    "desc": "Edit every movie, set covers and ratings, and fill in the information automatically.",
+    "ticks": [
+      "Cover editor – set or replace posters",
+      "Automatic cover search – only movies without a cover if you like",
+      "Rating &amp; year – shown in the list",
+      "Same tools for series – one workflow for everything"
+    ],
+    "image": "/images/editor_tab_3.webp"
+  },
+  {
+    "index": 4,
+    "label": "TMDB info",
+    "title": "TMDB movie &amp; series info",
+    "desc": "Posters, backgrounds, plot, cast, genre and episode details. You choose exactly what gets applied.",
+    "ticks": [
+      "Pick what to apply – title, year, poster, background, description, rating, genre",
+      "Automatic for new content – new movies and series get info after every playlist update",
+      "Full info page – posters, description and cast",
+      "Episodes too – episode details for series"
+    ],
+    "image": "/images/editor_tab_4.webp"
+  },
+  {
+    "index": 5,
+    "label": "Series",
+    "title": "Seasons &amp; episodes",
+    "desc": "A big, clear Seasons &amp; Episodes page with full episode editing.",
+    "ticks": [
+      "Edit episodes – name, URL and more",
+      "Browse seasons – easy to navigate",
+      "TiviMate &amp; Xtream ready – episodes output correctly",
+      "Covers and TMDB – same tools as movies"
+    ],
+    "image": "/images/editor_tab_5.webp"
+  },
+  {
+    "index": 6,
+    "label": "Categories",
+    "title": "Category editor",
+    "desc": "Providers send hundreds of categories. Sort, rename, hide, merge and delete them without ever opening a stream.",
+    "ticks": [
+      "Drag &amp; drop order – categories for live, movies and series",
+      "Merge &amp; duplicate – combine or copy categories",
+      "Delete empty categories – some players break on empty ones",
+      "Recycle bin – deleted categories can be restored"
+    ],
+    "image": "/images/editor_tab_6.webp"
+  }
+]
