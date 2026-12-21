@@ -32,7 +32,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           title="CBR TV Home"
         >
           <img
-            src="/images/cbrtv_logo.png"
+            src="images/cbrtv_logo.png"
             alt="CBR TV Logo"
             className="w-8 h-8 rounded-lg object-cover border border-white/10"
             onError={(e) => {

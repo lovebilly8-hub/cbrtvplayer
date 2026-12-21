@@ -158,7 +158,7 @@ export const PlayerPage: React.FC<PlayerPageProps> = ({ onNavigate }) => {
                   </span>
                 </div>
                 <img
-                  src="/images/hero_shot.webp"
+                  src="images/hero_shot.webp"
                   alt="CBR TV control panel dashboard"
                   className="w-full h-auto block"
                   width={2040}
@@ -610,7 +610,7 @@ export const PlayerPage: React.FC<PlayerPageProps> = ({ onNavigate }) => {
 
               <div className="p-3 bg-slate-950/60 overflow-hidden">
                 <img
-                  src={currentView.image}
+                  src={currentView.image.startsWith('/') ? currentView.image.slice(1) : currentView.image}
                   alt={`${currentView.title} screen of the control panel`}
                   className="w-full h-auto rounded-lg shadow-inner border border-white/5 object-cover"
                 />
