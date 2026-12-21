@@ -120,7 +120,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
             <div className="lg:col-span-6">
               <div className="rounded-2xl border border-[var(--line)] bg-[var(--card)] p-2.5 shadow-2xl overflow-hidden">
                 <img
-                  src="images/editor_feature_1_cbr_tv_editor_channel_editor.webp"
+                  src="/images/editor_feature_1_cbr_tv_editor_channel_editor.webp"
                   alt="CBR TV Editor channel editor"
                   className="w-full h-auto rounded-xl block object-cover"
                   width={1600}
@@ -181,7 +181,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
                 </div>
               </div>
               <img
-                src={currentPane.image.startsWith('/') ? currentPane.image.slice(1) : currentPane.image}
+                src={currentPane.image}
                 alt={currentPane.title}
                 className="w-full h-auto object-cover"
               />
@@ -242,7 +242,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
                 Chat with the AI Assistant
               </div>
               <img
-                src="images/editor_feature_2_ai_assistant_chat.webp"
+                src="/images/editor_feature_2_ai_assistant_chat.webp"
                 alt="AI assistant chat"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -253,7 +253,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
                 Review and approve proposed changes
               </div>
               <img
-                src="images/editor_feature_3_ai_proposals_approved.webp"
+                src="/images/editor_feature_3_ai_proposals_approved.webp"
                 alt="AI proposals approved"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -264,7 +264,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
                 Custom rules per playlist
               </div>
               <img
-                src="images/editor_feature_4_rules_per_playlist.webp"
+                src="/images/editor_feature_4_rules_per_playlist.webp"
                 alt="Rules per playlist"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -275,7 +275,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
                 Secure AI API connection
               </div>
               <img
-                src="images/editor_feature_5_ai_connection.webp"
+                src="/images/editor_feature_5_ai_connection.webp"
                 alt="AI connection"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -326,7 +326,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
                 <span className="text-emerald-400">Automatic Sync</span>
               </div>
               <img
-                src="images/editor_feature_6_smart_aed_event_guide.webp"
+                src="/images/editor_feature_6_smart_aed_event_guide.webp"
                 alt="Smart AED event guide"
                 className="w-full h-auto rounded-xl shadow-inner border border-white/5"
               />
@@ -359,7 +359,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
                 <span className="text-amber-500 font-mono">Parallel Probes</span>
               </div>
               <img
-                src="images/editor_feature_7_stream_checker_setup.webp"
+                src="/images/editor_feature_7_stream_checker_setup.webp"
                 alt="Stream checker setup"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -371,7 +371,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
                 <span className="text-emerald-400 font-mono">Instant Audit</span>
               </div>
               <img
-                src="images/editor_feature_8_stream_checker_results.webp"
+                src="/images/editor_feature_8_stream_checker_results.webp"
                 alt="Stream checker results"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -400,7 +400,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-[var(--card)] border border-[var(--line)] rounded-2xl p-4 shadow-md space-y-2">
               <img
-                src="images/editor_feature_16_automatic_epg_search.webp"
+                src="/images/editor_feature_16_automatic_epg_search.webp"
                 alt="Automatic EPG search"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -414,7 +414,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
 
             <div className="bg-[var(--card)] border border-[var(--line)] rounded-2xl p-4 shadow-md space-y-2">
               <img
-                src="images/editor_feature_17_automatic_logo_search.webp"
+                src="/images/editor_feature_17_automatic_logo_search.webp"
                 alt="Automatic logo search"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -428,7 +428,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
 
             <div className="bg-[var(--card)] border border-[var(--line)] rounded-2xl p-4 shadow-md space-y-2">
               <img
-                src="images/editor_feature_18_automatic_name_optimizer.webp"
+                src="/images/editor_feature_18_automatic_name_optimizer.webp"
                 alt="Automatic name optimizer"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -442,7 +442,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
 
             <div className="bg-[var(--card)] border border-[var(--line)] rounded-2xl p-4 shadow-md space-y-2">
               <img
-                src="images/editor_feature_19_automatic_tmdb_info.webp"
+                src="/images/editor_feature_19_automatic_tmdb_info.webp"
                 alt="Automatic TMDB info"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -465,7 +465,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 rounded-2xl overflow-hidden border border-[var(--line)] bg-[var(--card)] shadow-2xl p-3">
               <img
-                src="images/editor_feature_22_customer_management.webp"
+                src="/images/editor_feature_22_customer_management.webp"
                 alt="Customer management"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -508,7 +508,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-[var(--card)] border border-[var(--line)] rounded-2xl p-4 shadow-md space-y-2">
               <img
-                src="images/editor_feature_23_stream_monitor.webp"
+                src="/images/editor_feature_23_stream_monitor.webp"
                 alt="Stream monitor"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -522,7 +522,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
 
             <div className="bg-[var(--card)] border border-[var(--line)] rounded-2xl p-4 shadow-md space-y-2">
               <img
-                src="images/editor_feature_24_playlist_manager.webp"
+                src="/images/editor_feature_24_playlist_manager.webp"
                 alt="Playlist manager"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -536,7 +536,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
 
             <div className="bg-[var(--card)] border border-[var(--line)] rounded-2xl p-4 shadow-md space-y-2">
               <img
-                src="images/editor_feature_25_proxy_servers.webp"
+                src="/images/editor_feature_25_proxy_servers.webp"
                 alt="Proxy servers"
                 className="w-full h-auto rounded-xl border border-white/5"
               />
@@ -550,7 +550,7 @@ export const EditorPage: React.FC<EditorPageProps> = ({ onNavigate }) => {
 
             <div className="bg-[var(--card)] border border-[var(--line)] rounded-2xl p-4 shadow-md space-y-2">
               <img
-                src="images/editor_feature_26_editor_settings.webp"
+                src="/images/editor_feature_26_editor_settings.webp"
                 alt="Editor settings"
                 className="w-full h-auto rounded-xl border border-white/5"
               />

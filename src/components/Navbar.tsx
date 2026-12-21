@@ -32,7 +32,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           title="CBR TV Home"
         >
           <img
-            src="images/cbrtv_logo.png"
+            src="/images/cbrtv_logo.png"
             alt="CBR TV Logo"
             className="w-8 h-8 rounded-lg object-cover border border-white/10"
             onError={(e) => {
@@ -44,8 +44,8 @@ export const Navbar: React.FC<NavbarProps> = ({
           </span>
         </button>
 
-        {/* Desktop Navigation Links (Visible on Large screens: 1024px and up) */}
-        <div className="hidden lg:flex items-center gap-2.5 xl:gap-4 text-[13px] xl:text-[14px] font-medium text-[var(--muted)]">
+        {/* Desktop Navigation Links (Visible on XL screens: 1280px and up so no item clips) */}
+        <div className="hidden xl:flex items-center gap-1.5 2xl:gap-3 text-[13px] 2xl:text-[14px] font-medium text-[var(--muted)]">
           <button
             onClick={() => handleNavClick('player', '#suite')}
             className="cursor-pointer transition-colors hover:text-[var(--text)] whitespace-nowrap py-1 px-1.5 hover:bg-[var(--card)]/50 rounded-lg"
@@ -145,10 +145,10 @@ export const Navbar: React.FC<NavbarProps> = ({
             <ArrowRight className="w-3.5 h-3.5" />
           </button>
 
-          {/* Mobile hamburger button (Visible below 1024px) */}
+          {/* Mobile hamburger button (Visible below 1280px) */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden w-9 h-9 rounded-xl border border-[var(--line)] text-[var(--muted)] hover:text-[var(--text)] flex items-center justify-center cursor-pointer"
+            className="xl:hidden w-9 h-9 rounded-xl border border-[var(--line)] text-[var(--muted)] hover:text-[var(--text)] flex items-center justify-center cursor-pointer"
             aria-label="Open mobile menu"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -156,9 +156,9 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>
       </div>
 
-      {/* Mobile Drawer (Visible on screens below 1024px) */}
+      {/* Mobile Drawer (Visible on screens below 1280px) */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-b border-[var(--line)] bg-[var(--bg2)] px-5 py-5 space-y-3 shadow-2xl animate-in slide-in-from-top-2 duration-200 max-h-[85vh] overflow-y-auto">
+        <div className="xl:hidden border-b border-[var(--line)] bg-[var(--bg2)] px-5 py-5 space-y-3 shadow-2xl animate-in slide-in-from-top-2 duration-200 max-h-[85vh] overflow-y-auto">
           <div className="flex flex-col space-y-1 text-sm font-medium">
             <button
               onClick={() => handleNavClick('player', '#suite')}

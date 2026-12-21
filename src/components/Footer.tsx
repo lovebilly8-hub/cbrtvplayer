@@ -79,7 +79,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               </li>
               <li>
                 <button
-                  onClick={() => onNavigate('player', '#features')}
+                  onClick={() => onNavigate('player', '#player')}
                   className="hover:text-[var(--text)] text-left transition-colors cursor-pointer"
                 >
                   Features &amp; Codecs
@@ -103,7 +103,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               </li>
               <li>
                 <button
-                  onClick={() => onNavigate('player', '#pricing')}
+                  onClick={() => onNavigate('player', '#plans')}
                   className="hover:text-[var(--text)] text-left transition-colors cursor-pointer"
                 >
                   Pricing &amp; Editions

@@ -134,36 +134,23 @@ export const PlayerPage: React.FC<PlayerPageProps> = ({ onNavigate }) => {
               </div>
             </div>
 
-            {/* Right Column: Clean Stacked Showcase (No Overlap, Fully Visible) */}
-            <div className="lg:col-span-6 space-y-6 max-w-[560px] mx-auto w-full">
-              {/* 16:9 TV Frame with Home UI Simulation */}
-              <div className="rounded-[16px] bg-black border-[7px] border-[#1d2129] shadow-2xl overflow-hidden aspect-[16/9] relative">
-                <div
-                  className="ui w-full h-full"
-                  dangerouslySetInnerHTML={{ __html: homeScreenHtml }}
-                />
-              </div>
-
-              {/* Control Panel Dashboard Shot */}
-              <div className="bg-[var(--card)] border border-[var(--line)] rounded-2xl overflow-hidden shadow-2xl">
-                <div className="bar2 flex items-center justify-between px-3.5 py-2.5 bg-[var(--bg2)] border-b border-[var(--line)] text-xs text-[var(--muted)]">
-                  <div className="flex items-center gap-1.5">
-                    <span className="w-2.5 h-2.5 rounded-full bg-red-500" />
-                    <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
-                    <span className="ml-2 font-mono text-[11px] text-[var(--text)]">panel.cbrtv.io / dashboard</span>
-                  </div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider bg-amber-500/15 text-amber-500 px-2 py-0.5 rounded border border-amber-500/25">
-                    Live Dashboard
-                  </span>
+            {/* Right Column: Original .stage showcase (TV frame + Control Panel Dashboard) */}
+            <div className="lg:col-span-6 w-full">
+              <div className="stage" aria-hidden="true">
+                <div className="tv">
+                  <div
+                    className="ui"
+                    dangerouslySetInnerHTML={{ __html: homeScreenHtml }}
+                  />
                 </div>
-                <img
-                  src="images/hero_shot.webp"
-                  alt="CBR TV control panel dashboard"
-                  className="w-full h-auto block"
-                  width={2040}
-                  height={1260}
-                />
+                <div className="shot-hero">
+                  <img
+                    src="/images/hero_shot.webp"
+                    alt="CBR TV control panel dashboard"
+                    width={2040}
+                    height={1260}
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -608,13 +595,11 @@ export const PlayerPage: React.FC<PlayerPageProps> = ({ onNavigate }) => {
                 </span>
               </div>
 
-              <div className="p-3 bg-slate-950/60 overflow-hidden">
-                <img
-                  src={currentView.image.startsWith('/') ? currentView.image.slice(1) : currentView.image}
-                  alt={`${currentView.title} screen of the control panel`}
-                  className="w-full h-auto rounded-lg shadow-inner border border-white/5 object-cover"
-                />
-              </div>
+              <img
+                src={currentView.image}
+                alt={`${currentView.title} screen of the control panel`}
+                className="w-full h-auto block"
+              />
 
               <div className="vtext p-6 sm:p-8 space-y-4 border-t border-[var(--line)]">
                 <div className="flex items-center justify-between">
