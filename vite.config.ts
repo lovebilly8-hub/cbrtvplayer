@@ -25,6 +25,11 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+          const distIndex = path.resolve(distDir, 'index.html');
+          if (fs.existsSync(distIndex)) {
+            fs.copyFileSync(distIndex, path.resolve(distDir, 'editor.html'));
+            fs.copyFileSync(distIndex, path.resolve(distDir, 'contact.html'));
+          }
         },
       },
     ],

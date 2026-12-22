@@ -7,8 +7,31 @@ import { EditorPage } from './pages/EditorPage';
 import { ContactPage } from './pages/ContactPage';
 
 export default function App() {
-  const [activePage, setActivePage] = useState<ActivePage>('player');
-  const [contactTopic, setContactTopic] = useState<string>('demo');
+  const getInitialPage = (): ActivePage => {
+    try {
+      const search = new URLSearchParams(window.location.search);
+      const pageParam = search.get('page');
+      const hash = window.location.hash.toLowerCase();
+      const path = window.location.pathname.toLowerCase();
+      if (pageParam === 'editor' || hash.includes('#editor') || path.includes('editor')) return 'editor';
+      if (pageParam === 'contact' || hash.includes('#contact') || path.includes('contact')) return 'contact';
+    } catch (_) {}
+    return 'player';
+  };
+
+  const getInitialTopic = (): string => {
+    try {
+      const search = new URLSearchParams(window.location.search);
+      const topic = search.get('topic');
+      if (topic && ['demo', 'hosted', 'self', 'editor', 'general'].includes(topic)) return topic;
+      const hash = window.location.hash.replace('#', '');
+      if (['demo', 'hosted', 'self', 'editor', 'general'].includes(hash)) return hash;
+    } catch (_) {}
+    return 'demo';
+  };
+
+  const [activePage, setActivePage] = useState<ActivePage>(getInitialPage);
+  const [contactTopic, setContactTopic] = useState<string>(getInitialTopic);
   const [theme, setTheme] = useState<'dark' | 'light'>('dark');
 
   // Initialize theme from localStorage or system preference
@@ -64,6 +87,11 @@ export default function App() {
         setContactTopic(cleanTopic);
       }
     }
+
+    try {
+      const newUrl = page === 'player' ? (anchor || '/') : `/?page=${page}${anchor || ''}`;
+      window.history.replaceState({ page, anchor }, '', newUrl);
+    } catch (_) {}
 
     if (anchor && anchor !== '#top') {
       const scrollTarget = () => {
