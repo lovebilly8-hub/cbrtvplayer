@@ -89,7 +89,12 @@ export default function App() {
     }
 
     try {
-      const newUrl = page === 'player' ? (anchor || '/') : `/?page=${page}${anchor || ''}`;
+      const newUrl =
+        page === 'player'
+          ? (anchor || '/')
+          : page === 'editor'
+          ? `/editor.html${anchor || ''}`
+          : `/contact.html${anchor || ''}`;
       window.history.replaceState({ page, anchor }, '', newUrl);
     } catch (_) {}
 

@@ -27,8 +27,95 @@ export default defineConfig(() => {
           }
           const distIndex = path.resolve(distDir, 'index.html');
           if (fs.existsSync(distIndex)) {
-            fs.copyFileSync(distIndex, path.resolve(distDir, 'editor.html'));
-            fs.copyFileSync(distIndex, path.resolve(distDir, 'contact.html'));
+            const indexHtml = fs.readFileSync(distIndex, 'utf-8');
+
+            // Generate editor.html with self-referencing canonical & meta
+            const editorHtml = indexHtml
+              .replace(
+                /<title>[^<]*<\/title>/,
+                '<title>IPTV Editor: M3U &amp; Xtream Playlist, EPG Editor, AI | CBR TV</title>'
+              )
+              .replace(
+                /<meta name="description" content="[^"]*" \/>/,
+                '<meta name="description" content="Online IPTV editor for M3U and Xtream playlists: clean channels, add EPG, logos and TMDB info, check dead streams and let the AI assistant help. Try a demo." />'
+              )
+              .replace(
+                /<link rel="canonical" href="[^"]*" \/>/,
+                '<link rel="canonical" href="https://cbrtvplayer.com/editor.html" />'
+              )
+              .replace(
+                /<link rel="alternate" hreflang="en" href="[^"]*" \/>/,
+                '<link rel="alternate" hreflang="en" href="https://cbrtvplayer.com/editor.html" />'
+              )
+              .replace(
+                /<link rel="alternate" hreflang="x-default" href="[^"]*" \/>/,
+                '<link rel="alternate" hreflang="x-default" href="https://cbrtvplayer.com/editor.html" />'
+              )
+              .replace(
+                /<meta property="og:title" content="[^"]*" \/>/,
+                '<meta property="og:title" content="IPTV Editor: M3U &amp; Xtream Playlist, EPG Editor, AI | CBR TV" />'
+              )
+              .replace(
+                /<meta property="og:description" content="[^"]*" \/>/,
+                '<meta property="og:description" content="Online IPTV editor for M3U and Xtream playlists: clean channels, add EPG, logos and TMDB info, check dead streams and let the AI assistant help. Try a demo." />'
+              )
+              .replace(
+                /<meta property="og:url" content="[^"]*" \/>/,
+                '<meta property="og:url" content="https://cbrtvplayer.com/editor.html" />'
+              )
+              .replace(
+                /<meta name="twitter:title" content="[^"]*" \/>/,
+                '<meta name="twitter:title" content="IPTV Editor: M3U &amp; Xtream Playlist, EPG Editor, AI | CBR TV" />'
+              )
+              .replace(
+                /<meta name="twitter:description" content="[^"]*" \/>/,
+                '<meta name="twitter:description" content="Online IPTV editor for M3U and Xtream playlists: clean channels, add EPG, logos and TMDB info, check dead streams and let the AI assistant help. Try a demo." />'
+              );
+            fs.writeFileSync(path.resolve(distDir, 'editor.html'), editorHtml, 'utf-8');
+
+            // Generate contact.html with self-referencing canonical & meta
+            const contactHtml = indexHtml
+              .replace(
+                /<title>[^<]*<\/title>/,
+                '<title>Request a Demo or Quote | CBR TV IPTV Player &amp; Editor</title>'
+              )
+              .replace(
+                /<meta name="description" content="[^"]*" \/>/,
+                '<meta name="description" content="Ask for a free demo or a quote for the CBR TV IPTV player, control panel and editor. Message us on WhatsApp, Telegram or Discord." />'
+              )
+              .replace(
+                /<link rel="canonical" href="[^"]*" \/>/,
+                '<link rel="canonical" href="https://cbrtvplayer.com/contact.html" />'
+              )
+              .replace(
+                /<link rel="alternate" hreflang="en" href="[^"]*" \/>/,
+                '<link rel="alternate" hreflang="en" href="https://cbrtvplayer.com/contact.html" />'
+              )
+              .replace(
+                /<link rel="alternate" hreflang="x-default" href="[^"]*" \/>/,
+                '<link rel="alternate" hreflang="x-default" href="https://cbrtvplayer.com/contact.html" />'
+              )
+              .replace(
+                /<meta property="og:title" content="[^"]*" \/>/,
+                '<meta property="og:title" content="Request a Demo or Quote | CBR TV IPTV Player &amp; Editor" />'
+              )
+              .replace(
+                /<meta property="og:description" content="[^"]*" \/>/,
+                '<meta property="og:description" content="Ask for a free demo or a quote for the CBR TV IPTV player, control panel and editor. Message us on WhatsApp, Telegram or Discord." />'
+              )
+              .replace(
+                /<meta property="og:url" content="[^"]*" \/>/,
+                '<meta property="og:url" content="https://cbrtvplayer.com/contact.html" />'
+              )
+              .replace(
+                /<meta name="twitter:title" content="[^"]*" \/>/,
+                '<meta name="twitter:title" content="Request a Demo or Quote | CBR TV IPTV Player &amp; Editor" />'
+              )
+              .replace(
+                /<meta name="twitter:description" content="[^"]*" \/>/,
+                '<meta name="twitter:description" content="Ask for a free demo or a quote for the CBR TV IPTV player, control panel and editor. Message us on WhatsApp, Telegram or Discord." />'
+              );
+            fs.writeFileSync(path.resolve(distDir, 'contact.html'), contactHtml, 'utf-8');
           }
         },
       },
